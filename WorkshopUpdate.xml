@@ -1,0 +1,27 @@
+<Tasks>
+	<GetItem>
+		<!--  Can be found in the URL of your workshop item  -->
+		<ItemId Value="3851469505"/>
+	</GetItem>
+
+	<UpdateItem>
+		<!--  A direct path of your module  -->
+		<ModuleFolder Value="F:\SteamLibrary\steamapps\common\Mount &amp; Blade II Bannerlord\Modules\TakeBothReloaded"/>
+
+		<!--  Insert patch notes  -->
+		<ChangeNotes Value="Removed some template files the editor created at the beginning. It should be around 10kb lighter now"/>
+
+		<Tags>
+			<!--  You can use the following tags:  -->
+			<!--  DLC Required: War Sails - If your mod relies on the War Sails DLC, make sure to insert the tag  -->
+			<!--  Type: Graphical Enhancement, Map Pack, Partial Conversion, Sound, Total Conversion, Troops, UI, Utility, Weapons and Armour  -->
+			<!--  Setting: Native, Antiquity, Dark Ages, Medieval, Musket Era, Modern, Sci-Fi, Fantasy, Oriental, Apocalypse, Other  -->
+			<!--  Game Mode: Singleplayer, Multiplayer  -->
+			<!--  Compatible Version: e1.9.0, v1.0.0,... The currently available versions can be found at the Steam Workshop "Browse by Tag" section  -->
+			<Tag Value="Utility"/>
+			<Tag Value="Singleplayer"/>
+			<Tag Value="Multiplayer"/>
+			<Tag Value="v1.5.7"/>
+		</Tags>
+	</UpdateItem>
+</Tasks>
