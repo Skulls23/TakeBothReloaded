@@ -1,0 +1,31 @@
+<Module>
+	<Name value="TakeBothReloaded"/>
+	<Id value="TakeBothReloaded"/>
+	<Version value="v1.5.7"/>
+	<DefaultModule value="false"/>
+	<ModuleCategory value="Singleplayer"/>
+	<Official value="false"/>
+
+	<OutputPath>bin\Win64_Shipping_Client\</OutputPath>
+
+	<DependedModules>
+		<DependedModule Id="Native"/>
+		<DependedModule Id="SandBoxCore"/>
+		<DependedModule Id="Sandbox"/>
+		<DependedModule Id="CustomBattle"/>
+		<DependedModule Id="StoryMode"/>
+	</DependedModules>
+
+    <SubModules>
+    	<SubModule>
+		<Name value="TakeBothReloaded"/>
+		<DLLName value="TakeBothReloaded.dll"/>
+		<SubModuleClassType value="TakeBothReloaded.SubModule"/>
+		<Tags>
+			<Tag key="DedicatedServerType" value="none"/>
+			<Tag key="IsNoRenderModeElement" value="false"/>
+		</Tags>
+		</SubModule>
+	</SubModules>
+</Module>
+

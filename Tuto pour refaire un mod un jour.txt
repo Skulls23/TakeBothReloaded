@@ -1,0 +1,12 @@
+- With the modkit, create a new module (project)
+- To compile with vscode and a .csproj. Don't forget to modify the destination, for Bannerlord there's 2 Client, for the game and wEditor for the modkit
+- Don't delete the folders, even if empty, the modkit check their presence to know if the mod is a mod.
+- To publish on Steam, follow https://moddocs.bannerlord.com/steam-workshop/
+    - If the link is down
+        - remove the csproj and the .pdb (debug file from compilation, useless for publishing)
+        - In the modkit, use Publish Module, it will validate the mod and create a backup
+        - Then go \Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client and check that TaleWorlds.MountAndBlade.SteamWorkshop.exe is in here
+            - Modify the WorkshopCreate.xml to suits the mod, don't go too deep, just do the mod tags
+            - Launch cmd in that folder
+            - Type in cmd :
+                TaleWorlds.MountAndBlade.SteamWorkshop.exe "F:\SteamLibrary\steamapps\common\Mount & Blade II Bannerlord\Modules\TakeBothReloaded\WorkShopCreate.xml"
